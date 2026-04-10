@@ -1,7 +1,7 @@
 import { MongoClient } from 'mongodb';
 import mongoose from 'mongoose';
 
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://galvarez:71441137@clusterprojectsga.jfjrztz.mongodb.net/bd-techstore?retryWrites=true&w=majority&appName=ClusterProjectsGA';
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/bd-palacio-gamer';
 
 if (!MONGODB_URI) {
   throw new Error('Please define the MONGODB_URI environment variable inside .env.local');
