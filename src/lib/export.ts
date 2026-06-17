@@ -135,7 +135,7 @@ export async function exportCartToPDF(
   const total = items.reduce((sum, it) => sum + it.price * it.quantity, 0)
   // Colocar el total al lado derecho al fondo del documento
   const bottomMarginY = 70
-  let totalY = bottomMarginY
+  const totalY = bottomMarginY
   const boxWidth = 220
   const rightMarginX = 595 - headerLeft
   const boxX = rightMarginX - boxWidth

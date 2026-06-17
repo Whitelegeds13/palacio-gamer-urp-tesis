@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import "../styles/dashboard.css";
-import { CartProvider } from "../contexts/CartContext";
-import { ToastProvider } from "../contexts/ToastContext";
-import { AuthProvider } from "../contexts/AuthContext";
+import "@/styles/dashboard.css";
+import { CartProvider } from "@/contexts/CartContext";
+import { ToastProvider } from "@/contexts/ToastContext";
+import { AuthProvider } from "@/contexts/AuthContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

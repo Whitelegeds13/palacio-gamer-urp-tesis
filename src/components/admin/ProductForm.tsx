@@ -1,8 +1,8 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
-import { useToast } from '../../contexts/ToastContext';
-import ImageUpload from '../ui/ImageUpload';
+import { useToast } from '@/contexts/ToastContext';
+import ImageUpload from '@/components/ui/ImageUpload';
 import { 
   Save, 
   X, 

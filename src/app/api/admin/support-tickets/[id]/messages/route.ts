@@ -27,7 +27,7 @@ export async function POST(request: NextRequest, context: any) {
     const { id } = await context.params;
     const contentType = request.headers.get('content-type') || '';
     let textMessage: string | undefined;
-    let imageUrls: string[] = [];
+    const imageUrls: string[] = [];
 
     if (contentType.includes('multipart/form-data')) {
       const form = await request.formData();

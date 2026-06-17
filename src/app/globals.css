@@ -3,13 +3,31 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --radius: 0.5rem;
+  --palacio-primary: #155dfc;
+  --palacio-primary-light: #3b82f6;
+  --palacio-primary-dark: #1e40af;
+  --palacio-secondary: #ff5a1f;
+  --palacio-secondary-light: #ff8a4c;
+  --palacio-secondary-dark: #c2410c;
+  --palacio-surface: #f4f6fb;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-palacio-primary: var(--palacio-primary);
+  --color-palacio-primary-light: var(--palacio-primary-light);
+  --color-palacio-primary-dark: var(--palacio-primary-dark);
+  --color-palacio-secondary: var(--palacio-secondary);
+  --color-palacio-secondary-light: var(--palacio-secondary-light);
+  --color-palacio-secondary-dark: var(--palacio-secondary-dark);
+  --color-palacio-surface: var(--palacio-surface);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -88,6 +106,28 @@ img {
   /* Evitar desbordes horizontales accidentales */
   .no-x-overflow {
     overflow-x: hidden;
+  }
+
+  .admin-sidebar-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+
+  .admin-sidebar-scroll::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .admin-sidebar-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .admin-sidebar-scroll::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 999px;
+  }
+
+  .admin-sidebar-scroll::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
   }
 }
 
